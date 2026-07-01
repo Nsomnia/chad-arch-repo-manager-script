@@ -336,6 +336,8 @@ Server = https://downloads.devkitpro.org/packages
 Server = https://downloads.devkitpro.org/packages/linux/$arch/
 </nowiki>}}
 
+{{Expansion|Note: Synchronizing this repository may lead to ban.|section=devkitpro repo warning?}}
+
 === g14 ===
 
 * '''Maintainer:''' [https://gitlab.com/flukejones Luke Jones]
@@ -450,6 +452,17 @@ Server = https://linux-lts66.bemxio.xyz/
 Server = https://github.com/xdevs23/linux-nitrous/releases/latest/download
 </nowiki>}}
 
+=== linux-surface ===
+* '''Maintainer:''' [https://github.com/linux-surface Linux-Surface]
+* '''Description:''' Prebuilt packages for the Microsoft Surface line of computers.
+* '''Git repository:''' https://github.com/linux-surface, also for packaging issues and questions.
+* '''Key-ID:''' [https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc Linux-Surface Keys] (linux-surface keys) | [https://keys.openpgp.org/search?q=56C464BAAC421453 56C464BAAC421453] (keys.openpgp.org)
+
+{{bc|<nowiki>
+[linux-surface]
+Server = https://pkg.surfacelinux.com/arch/
+</nowiki>}}
+
 === liquorix ===
 
 * '''Maintainer:''' [https://aur.archlinux.org/account/damentz Steven Barrett (damentz)]
@@ -525,7 +538,7 @@ Server = http://repo.oscloud.info/
 === ownstuff ===
 
 * '''Maintainer:''' [https://aur.archlinux.org/account/Martchus Martchus]
-* '''Description:''' A lot of packages from the AUR and the referenced upstream page, e.g. a great number packages for mingw-w64 and Android cross compilation, nvidia-580xx packages (including compiled modules for {{Pkg|linux}} and {{Pkg|linux-lts}}), fonts, Perl modules, tools like {{AUR|tageditor-qt6}}, {{AUR|syncthingtray-qt6}}, {{Pkg|subtitlecomposer}} and {{AUR|qmplay2}}.
+* '''Description:''' A lot of packages from the AUR and the referenced upstream page, e.g. a great number packages for mingw-w64 and Android cross compilation, fonts, Perl modules, PianoBooster, {{AUR|tageditor-qt6}}, {{AUR|syncthingtray-qt6}} and {{AUR|qmplay2-git}}.
 * '''Upstream page''': https://github.com/Martchus/PKGBUILDs (sources beside the AUR) and https://martchus.dyn.f3l.de/buildservice/#package-search-section (package browser/search)
 * '''Key-ID:''' B9E36A7275FC61B464B67907E06FE8F53CDC6A4C
 
@@ -707,7 +720,7 @@ Server = https://pkgs.finelli.dev/arch/$arch
 * '''Maintainer:''' [https://toufy.me toufic ar. (toufy)]
 * '''Description:''' Weekly builds of AUR packages (mostly for development) that I use.
 * '''Upstream page:''' https://aur.toufy.me
-* '''Git repository:''' https://git.toufy.me/toufy/taur
+* '''Git repository:''' https://git.toufy.me/taur
 * '''Key-ID:''' [https://keyserver.ubuntu.com/pks/lookup?search=BBA33017E29E74FB&fingerprint=on&op=index BBA33017E29E74FB]
 
 {{bc|<nowiki>
@@ -729,7 +742,11 @@ Server = https://mirror.ppa.trinitydesktop.org/trinity/archlinux/$arch
 === xlibre ===
 
 * '''Maintainer:''' [https://aur.archlinux.org/account/xlibre xlibre]
-* '''Description:''' [[Xlibre]] is a fork of the [[Xorg]] Xserver with lots of code cleanups, fixes for existing issues and enhanced functionality. The creators and contributors of the XLibre project work to ensure continuity of the X system.
+
+* '''Description:''' [[Xlibre]] is the community-managed display server for the [https://en.wikipedia.org/wiki/X_Window_System_core_protocol X11 protocol]. The XLibre contributors strive to clean up and strengthen the existing code base while maintaining backward compatibility to make X11 a viable choice for the future.
+
+* '''Git repository:''' https://github.com/X11Libre/xserver/
+
 * '''Upstream page:''' https://x11libre.net/repo/arch_based/x86_64/README.html
 
 {{bc|<nowiki>
@@ -814,6 +831,18 @@ Server = https://archlinux-phalcon.gitlab.io/repository
 {{bc|<nowiki>
 [archlinux-php]
 Server = https://archlinux-php.gitlab.io/repository
+</nowiki>}}
+
+=== aur-packages ===
+
+* '''Maintainer:''' [https://aur.archlinux.org/account/itsme Sergey Kanafyev]
+* '''Description:''' Personal repository. Contains AUR packages with daily builds.
+* '''Git repo:''' https://github.com/its-me/arch-linux-repository
+
+{{bc|<nowiki>
+[aur-packages]
+SigLevel = Optional TrustAll
+Server = https://github.com/its-me/arch-linux-repository/releases/download/latest
 </nowiki>}}
 
 === dx37essentials ===
